@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dylan | Portfolio</title>
+  <meta name="description" content="Portfolio de Dylan, étudiant en recherche d'alternance : automatisation, Python, systèmes et réseau.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="barre">
+    <div class="page">
+      <a class="nom" href="#accueil">Dylan</a>
+      <nav aria-label="Navigation principale">
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="page">
+    <section id="accueil" class="accueil">
+      <p class="statut">Étudiant en recherche d'alternance</p>
+      <h1>J'automatise, je répare et j'apprends en construisant, <span class="chute">parfois un peu trop vite.</span></h1>
+      <div class="presentation">
+        <div>
+          <p class="intro">Je m'appelle Dylan. Autodidacte, je m'intéresse à l'automatisation, au matériel, au réseau et aux serveurs.</p>
+          <p>La notice, je l'ouvre rarement en premier : je préfère tester et comprendre par moi-même. C'est mon défaut, et c'est aussi comme ça que j'apprends.</p>
+        </div>
+        <dl class="fiche">
+          <div><dt>Formation</dt><dd>BTS SIO, option SISR</dd></div>
+          <div><dt>École</dt><dd>École Pratique de Marseille (CCI)</dd></div>
+          <div><dt>Recherche</dt><dd>Alternance en informatique</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <div class="competences">
+        <div>
+          <h3>Programmation</h3>
+          <p class="niveau">Python : niveau Terminale, spécialité NSI</p>
+          <ul>
+            <li>Développement assisté par IA : décrire le besoin, tester, signaler les erreurs et faire corriger</li>
+            <li>Installation de modèles d'IA locaux avec Ollama</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Systèmes et réseau</h3>
+          <ul>
+            <li>Windows et Linux (MX Linux) : installation et migration</li>
+            <li>Machines virtuelles : VirtualBox, Debian</li>
+            <li>Tailscale et accès à distance avec Parsec et SSH</li>
+            <li>Pi-hole, TrueNAS et ligne de commande</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Dépannage et maintenance</h3>
+          <ul>
+            <li>PC, imprimantes, webcams et appareils mobiles</li>
+            <li>Suppression d'un mineur de cryptomonnaie sur un PC infecté</li>
+            <li>Diagnostic de problèmes logiciels et de pilotes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <p class="note">Le code de ces projets a été écrit avec une IA. Mon rôle : avoir l'idée, définir ce que l'outil doit faire, le tester, signaler ce qui ne marche pas et décider des améliorations.</p>
+
+      <article>
+        <header><h3>Agent IA local</h3><span class="etat">En cours d'amélioration</span></header>
+        <p>Un agent qui fonctionne en local, sans carte graphique dédiée, et répond à des demandes en langage naturel. Il utilise des outils : fichiers, PowerShell et lecture de pages web.</p>
+        <p>Quand il ne sait pas faire une tâche, il écrit un script Python, le lance, le corrige et peut le conserver comme nouvel outil. Il peut aussi modifier son propre code, avec vérification de la syntaxe, sauvegarde et confirmation.</p>
+        <p>J'ai installé les modèles. L'IA a réglé les threads et le préchauffage pour un processeur Intel i5, et comparé plusieurs modèles Qwen pour trouver un compromis entre vitesse et qualité.</p>
+        <p class="outils">Python, Ollama, Qwen</p>
+      </article>
+
+      <article>
+        <header><h3>Transcription et génération de cours</h3><span class="etat">Prototype testé, en cours</span></header>
+        <p>Une application locale et gratuite conçue pour enregistrer le micro, transcrire le français, puis générer un cours structuré exportable en .txt, .md et .docx.</p>
+        <p><strong>Limites constatées en test :</strong> le micro de l'ordinateur distingue mal la voix de l'enseignant des bavardages, ce qui dégrade la transcription. La puissance du PC limite aussi la qualité des modèles utilisables.</p>
+        <p class="outils">faster-whisper, Ollama</p>
+      </article>
+
+      <article>
+        <header><h3>TBH Auto-Harvester</h3><span class="etat">Fonctionnel, abandonné</span></header>
+        <p>Une application de bureau pour un jeu : reconnaissance d'image, détection de rareté et farm automatique. Elle comprend une icône dans la zone de notification, un démarrage planifié sous Windows et la détection du verrouillage de session.</p>
+        <p>L'application fonctionnait correctement. J'ai arrêté son développement car je ne joue plus au jeu.</p>
+        <p class="outils">Python</p>
+      </article>
+
+      <article>
+        <header><h3>Suivi alimentaire sous Excel</h3><span class="etat">En cours</span></header>
+        <p>Un classeur avec une feuille par jour, une base d'aliments, le calcul automatique des calories et des macronutriments, et un bouton « Nouveau jour ».</p>
+        <p>La saisie d'un code-barres remplit automatiquement les informations de l'aliment. Cette fonction est opérationnelle.</p>
+        <p class="outils">Excel, VBA, API Open Food Facts</p>
+      </article>
+
+      <article>
+        <header><h3>Home lab : Pi-hole et Tailscale</h3><span class="etat">En cours de migration</span></header>
+        <p>Deux instances Pi-hole en machines virtuelles, accessibles à distance via Tailscale, pour bloquer les publicités sur tous mes appareils.</p>
+        <p>L'ensemble fonctionnait très bien. Je déplace maintenant l'une des deux instances vers TrueNAS ; cette migration est en attente d'une connexion Internet fixe.</p>
+        <p class="outils">VirtualBox, Debian, Pi-hole, Tailscale, TrueNAS</p>
+      </article>
+
+      <article>
+        <header><h3>Serveur TrueNAS maison</h3><span class="etat">En cours de mise en place</span></header>
+        <p>Installation de TrueNAS sur un PC pour du stockage et des applications, avec accès à distance par Tailscale.</p>
+        <p class="outils">TrueNAS, Tailscale</p>
+      </article>
+
+      <h3 class="autres">Autres réalisations</h3>
+      <ul>
+        <li>Quiz de nutrition (QCM, score, série de bonnes réponses), livré en .exe</li>
+        <li>Script PowerShell qui coupe Tailscale au lancement de certains jeux, puis le rétablit</li>
+        <li>Installation de MX Linux sur un ordinateur portable ancien</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p class="intro">Vous cherchez un alternant en informatique ? Écrivez-moi, je vous parlerai de mes projets et de ce que je veux apprendre.</p>
+      <p class="actions">
+        <a class="bouton principal" href="mailto:dylangeslin31@gmail.com">M'écrire</a>
+        <a class="bouton" href="https://www.linkedin.com/in/dylan-geslin-bts-siosisr/">Voir mon LinkedIn</a>
+      </p>
+      <dl class="fiche">
+        <div><dt>E-mail</dt><dd>dylangeslin31@gmail.com</dd></div>
+        <div><dt>Formation</dt><dd>BTS SIO SISR, École Pratique de Marseille (CCI)</dd></div>
+        <div><dt>Mobilité</dt><dd>Permis B, bientôt le permis moto</dd></div>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>
